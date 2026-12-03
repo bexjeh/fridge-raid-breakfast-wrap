@@ -8,6 +8,7 @@ import { join } from "node:path";
 // cumin. This entry takes the one format nobody used — eggs,
 // beans and cheese rolled in a warm tortilla and eaten walking
 // to class — with cumin and lime, the two seasonings nobody used.
+// Morning-rush design: one pan, one hand free, and the whole breakfast eaten on foot.
 // Gate 1-1000 chars.
 const RECIPE = `The 9 A.M. Walking Wrap — eggs, beans and cheese you eat on the way to class. Serves 1, 10 min, 1 pan, ~31g protein.
 You need: 2 eggs, 1 large flour tortilla wrap, 40g grated cheddar, 3 tbsp canned black beans, rinsed, 2 tbsp Greek yogurt, 1 tsp hot sauce, a pinch of cumin, a squeeze of lime, salt, pepper.
